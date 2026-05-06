@@ -1,6 +1,3 @@
-a=10
-b=20
-c=a+b
-print(a)
-print(b)
-print(c)
+var1=flot(100)
+print(type(var1))
+print(var1)
